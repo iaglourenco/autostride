@@ -1,6 +1,6 @@
 fastapi==0.128.3
 uvicorn[standard]==0.40.0
-python-multipart==0.0.22
+python-multipart==0.0.27
 ultralytics==8.4.12
 opencv-python==4.13.0.92
 pillow==12.1.1
